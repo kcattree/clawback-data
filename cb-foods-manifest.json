@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated": "2026-12-25T20:05:28.686841+00:00",
+  "generated": "2026-12-27T14:47:32.374891+00:00",
   "categories": [
     "beef",
     "lamb",
@@ -200,28 +200,28 @@
     {
       "category": "beef",
       "file": "cb-foods-beef.json",
-      "count": 21846,
-      "size_kb": 14411,
+      "count": 21511,
+      "size_kb": 14198,
       "parts": 1
     },
     {
       "category": "lamb",
       "file": "cb-foods-lamb.json",
-      "count": 658,
-      "size_kb": 464,
+      "count": 661,
+      "size_kb": 466,
       "parts": 1
     },
     {
       "category": "pork",
       "file": "cb-foods-pork.json",
-      "count": 20454,
-      "size_kb": 13578,
+      "count": 20515,
+      "size_kb": 13619,
       "parts": 1
     },
     {
       "category": "poultry",
       "file": "cb-foods-poultry-1of2.json",
-      "count": 21417,
+      "count": 21418,
       "size_kb": 14999,
       "part": 1,
       "parts": 2
@@ -229,30 +229,30 @@
     {
       "category": "poultry",
       "file": "cb-foods-poultry-2of2.json",
-      "count": 3394,
-      "size_kb": 2376,
+      "count": 3799,
+      "size_kb": 2659,
       "part": 2,
       "parts": 2
     },
     {
       "category": "seafood",
       "file": "cb-foods-seafood.json",
-      "count": 21378,
-      "size_kb": 14602,
+      "count": 21431,
+      "size_kb": 14640,
       "parts": 1
     },
     {
       "category": "eggs",
       "file": "cb-foods-eggs.json",
-      "count": 3691,
-      "size_kb": 2417,
+      "count": 3689,
+      "size_kb": 2416,
       "parts": 1
     },
     {
       "category": "milk",
       "file": "cb-foods-milk.json",
-      "count": 18728,
-      "size_kb": 10927,
+      "count": 18944,
+      "size_kb": 11057,
       "parts": 1
     },
     {
@@ -266,23 +266,23 @@
     {
       "category": "cheese",
       "file": "cb-foods-cheese-2of2.json",
-      "count": 13998,
-      "size_kb": 8403,
+      "count": 13985,
+      "size_kb": 8396,
       "part": 2,
       "parts": 2
     },
     {
       "category": "yogurt",
       "file": "cb-foods-yogurt.json",
-      "count": 10310,
-      "size_kb": 6020,
+      "count": 10299,
+      "size_kb": 6013,
       "parts": 1
     },
     {
       "category": "legumes",
       "file": "cb-foods-legumes.json",
       "count": 9147,
-      "size_kb": 5974,
+      "size_kb": 5836,
       "parts": 1
     },
     {
@@ -295,21 +295,21 @@
     {
       "category": "nuts",
       "file": "cb-foods-nuts.json",
-      "count": 11021,
-      "size_kb": 6759,
+      "count": 10845,
+      "size_kb": 6653,
       "parts": 1
     },
     {
       "category": "seeds",
       "file": "cb-foods-seeds.json",
-      "count": 3395,
-      "size_kb": 2059,
+      "count": 3393,
+      "size_kb": 2058,
       "parts": 1
     },
     {
       "category": "grains",
       "file": "cb-foods-grains-1of2.json",
-      "count": 23782,
+      "count": 24683,
       "size_kb": 14999,
       "part": 1,
       "parts": 2
@@ -317,8 +317,8 @@
     {
       "category": "grains",
       "file": "cb-foods-grains-2of2.json",
-      "count": 1928,
-      "size_kb": 1225,
+      "count": 1235,
+      "size_kb": 754,
       "part": 2,
       "parts": 2
     },
@@ -326,20 +326,20 @@
       "category": "rice",
       "file": "cb-foods-rice.json",
       "count": 5556,
-      "size_kb": 3463,
+      "size_kb": 3284,
       "parts": 1
     },
     {
       "category": "pasta",
       "file": "cb-foods-pasta.json",
       "count": 24347,
-      "size_kb": 14556,
+      "size_kb": 13923,
       "parts": 1
     },
     {
       "category": "bakery",
       "file": "cb-foods-bakery-1of2.json",
-      "count": 25671,
+      "count": 25670,
       "size_kb": 14999,
       "part": 1,
       "parts": 2
@@ -347,8 +347,8 @@
     {
       "category": "bakery",
       "file": "cb-foods-bakery-2of2.json",
-      "count": 7041,
-      "size_kb": 4138,
+      "count": 7163,
+      "size_kb": 4209,
       "part": 2,
       "parts": 2
     },
@@ -371,15 +371,15 @@
     {
       "category": "vegetables",
       "file": "cb-foods-vegetables-3of3.json",
-      "count": 13593,
-      "size_kb": 9225,
+      "count": 13591,
+      "size_kb": 9224,
       "part": 3,
       "parts": 3
     },
     {
       "category": "fruits",
       "file": "cb-foods-fruits-1of2.json",
-      "count": 24830,
+      "count": 24832,
       "size_kb": 14999,
       "part": 1,
       "parts": 2
@@ -387,30 +387,30 @@
     {
       "category": "fruits",
       "file": "cb-foods-fruits-2of2.json",
-      "count": 10257,
-      "size_kb": 6257,
+      "count": 9040,
+      "size_kb": 5501,
       "part": 2,
       "parts": 2
     },
     {
       "category": "dried_fruits",
       "file": "cb-foods-dried_fruits.json",
-      "count": 2452,
-      "size_kb": 1438,
+      "count": 2643,
+      "size_kb": 1550,
       "parts": 1
     },
     {
       "category": "fats_oils",
       "file": "cb-foods-fats_oils.json",
-      "count": 9214,
-      "size_kb": 5789,
+      "count": 9194,
+      "size_kb": 5779,
       "parts": 1
     },
     {
       "category": "spreads",
       "file": "cb-foods-spreads.json",
-      "count": 23510,
-      "size_kb": 14128,
+      "count": 23547,
+      "size_kb": 14147,
       "parts": 1
     },
     {
@@ -424,30 +424,30 @@
     {
       "category": "beverages",
       "file": "cb-foods-beverages-2of2.json",
-      "count": 21071,
-      "size_kb": 13033,
+      "count": 21341,
+      "size_kb": 13199,
       "part": 2,
       "parts": 2
     },
     {
       "category": "hot_drinks",
       "file": "cb-foods-hot_drinks.json",
-      "count": 13913,
-      "size_kb": 8327,
+      "count": 14115,
+      "size_kb": 8442,
       "parts": 1
     },
     {
       "category": "juices",
       "file": "cb-foods-juices.json",
-      "count": 15132,
-      "size_kb": 9115,
+      "count": 15193,
+      "size_kb": 9152,
       "parts": 1
     },
     {
       "category": "water",
       "file": "cb-foods-water.json",
-      "count": 10487,
-      "size_kb": 6702,
+      "count": 10633,
+      "size_kb": 6792,
       "parts": 1
     },
     {
@@ -460,7 +460,7 @@
     {
       "category": "meals",
       "file": "cb-foods-meals-1of2.json",
-      "count": 24374,
+      "count": 24375,
       "size_kb": 14999,
       "part": 1,
       "parts": 2
@@ -468,8 +468,8 @@
     {
       "category": "meals",
       "file": "cb-foods-meals-2of2.json",
-      "count": 14558,
-      "size_kb": 8924,
+      "count": 14472,
+      "size_kb": 8872,
       "part": 2,
       "parts": 2
     },
@@ -497,7 +497,7 @@
     {
       "category": "desserts",
       "file": "cb-foods-desserts-1of3.json",
-      "count": 24735,
+      "count": 24733,
       "size_kb": 14999,
       "part": 1,
       "parts": 3
@@ -505,7 +505,7 @@
     {
       "category": "desserts",
       "file": "cb-foods-desserts-2of3.json",
-      "count": 24685,
+      "count": 24702,
       "size_kb": 14999,
       "part": 2,
       "parts": 3
@@ -513,15 +513,15 @@
     {
       "category": "desserts",
       "file": "cb-foods-desserts-3of3.json",
-      "count": 16546,
-      "size_kb": 10108,
+      "count": 17662,
+      "size_kb": 10796,
       "part": 3,
       "parts": 3
     },
     {
       "category": "candy",
       "file": "cb-foods-candy-1of3.json",
-      "count": 24380,
+      "count": 24374,
       "size_kb": 14999,
       "part": 1,
       "parts": 3
@@ -529,7 +529,7 @@
     {
       "category": "candy",
       "file": "cb-foods-candy-2of3.json",
-      "count": 24340,
+      "count": 24393,
       "size_kb": 14999,
       "part": 2,
       "parts": 3
@@ -537,15 +537,15 @@
     {
       "category": "candy",
       "file": "cb-foods-candy-3of3.json",
-      "count": 5268,
-      "size_kb": 3281,
+      "count": 6790,
+      "size_kb": 4222,
       "part": 3,
       "parts": 3
     },
     {
       "category": "ice_cream",
       "file": "cb-foods-ice_cream-1of2.json",
-      "count": 25128,
+      "count": 25135,
       "size_kb": 14999,
       "part": 1,
       "parts": 2
@@ -553,15 +553,15 @@
     {
       "category": "ice_cream",
       "file": "cb-foods-ice_cream-2of2.json",
-      "count": 425,
-      "size_kb": 275,
+      "count": 616,
+      "size_kb": 395,
       "part": 2,
       "parts": 2
     },
     {
       "category": "chips",
       "file": "cb-foods-chips-1of4.json",
-      "count": 25227,
+      "count": 25214,
       "size_kb": 14999,
       "part": 1,
       "parts": 4
@@ -569,7 +569,7 @@
     {
       "category": "chips",
       "file": "cb-foods-chips-2of4.json",
-      "count": 25092,
+      "count": 25098,
       "size_kb": 14999,
       "part": 2,
       "parts": 4
@@ -577,7 +577,7 @@
     {
       "category": "chips",
       "file": "cb-foods-chips-3of4.json",
-      "count": 25174,
+      "count": 25142,
       "size_kb": 14999,
       "part": 3,
       "parts": 4
@@ -585,29 +585,29 @@
     {
       "category": "chips",
       "file": "cb-foods-chips-4of4.json",
-      "count": 14094,
-      "size_kb": 8447,
+      "count": 12293,
+      "size_kb": 7368,
       "part": 4,
       "parts": 4
     },
     {
       "category": "crackers",
       "file": "cb-foods-crackers.json",
-      "count": 10474,
-      "size_kb": 6335,
+      "count": 10465,
+      "size_kb": 6329,
       "parts": 1
     },
     {
       "category": "snack_bars",
       "file": "cb-foods-snack_bars.json",
-      "count": 10759,
-      "size_kb": 6647,
+      "count": 11428,
+      "size_kb": 7059,
       "parts": 1
     },
     {
       "category": "sauces",
       "file": "cb-foods-sauces-1of2.json",
-      "count": 25567,
+      "count": 25565,
       "size_kb": 14999,
       "part": 1,
       "parts": 2
@@ -615,50 +615,50 @@
     {
       "category": "sauces",
       "file": "cb-foods-sauces-2of2.json",
-      "count": 19205,
-      "size_kb": 11251,
+      "count": 19442,
+      "size_kb": 11390,
       "part": 2,
       "parts": 2
     },
     {
       "category": "spices",
       "file": "cb-foods-spices.json",
-      "count": 19949,
-      "size_kb": 12120,
+      "count": 19479,
+      "size_kb": 11840,
       "parts": 1
     },
     {
       "category": "dressings",
       "file": "cb-foods-dressings.json",
-      "count": 7879,
-      "size_kb": 4786,
+      "count": 7882,
+      "size_kb": 4787,
       "parts": 1
     },
     {
       "category": "supplements",
       "file": "cb-foods-supplements.json",
-      "count": 3930,
-      "size_kb": 2511,
+      "count": 3922,
+      "size_kb": 2505,
       "parts": 1
     },
     {
       "category": "sports_nutrition",
       "file": "cb-foods-sports_nutrition.json",
-      "count": 6920,
-      "size_kb": 4469,
+      "count": 6905,
+      "size_kb": 4459,
       "parts": 1
     },
     {
       "category": "baby_food",
       "file": "cb-foods-baby_food.json",
-      "count": 1596,
-      "size_kb": 907,
+      "count": 1600,
+      "size_kb": 909,
       "parts": 1
     },
     {
       "category": "other",
       "file": "cb-foods-other-1of7.json",
-      "count": 28187,
+      "count": 28176,
       "size_kb": 14999,
       "part": 1,
       "parts": 7
@@ -666,7 +666,7 @@
     {
       "category": "other",
       "file": "cb-foods-other-2of7.json",
-      "count": 28409,
+      "count": 28397,
       "size_kb": 14999,
       "part": 2,
       "parts": 7
@@ -674,7 +674,7 @@
     {
       "category": "other",
       "file": "cb-foods-other-3of7.json",
-      "count": 28434,
+      "count": 28417,
       "size_kb": 14999,
       "part": 3,
       "parts": 7
@@ -682,7 +682,7 @@
     {
       "category": "other",
       "file": "cb-foods-other-4of7.json",
-      "count": 28328,
+      "count": 28325,
       "size_kb": 14999,
       "part": 4,
       "parts": 7
@@ -690,7 +690,7 @@
     {
       "category": "other",
       "file": "cb-foods-other-5of7.json",
-      "count": 28061,
+      "count": 27950,
       "size_kb": 14999,
       "part": 5,
       "parts": 7
@@ -698,7 +698,7 @@
     {
       "category": "other",
       "file": "cb-foods-other-6of7.json",
-      "count": 27054,
+      "count": 27104,
       "size_kb": 14999,
       "part": 6,
       "parts": 7
@@ -706,8 +706,8 @@
     {
       "category": "other",
       "file": "cb-foods-other-7of7.json",
-      "count": 5697,
-      "size_kb": 3078,
+      "count": 4220,
+      "size_kb": 2273,
       "part": 7,
       "parts": 7
     }
