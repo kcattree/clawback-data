@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated": "2026-12-27T14:47:32.374891+00:00",
+  "generated": "2026-12-31T18:37:46.824099+00:00",
   "categories": [
     "beef",
     "lamb",
@@ -200,8 +200,8 @@
     {
       "category": "beef",
       "file": "cb-foods-beef.json",
-      "count": 21511,
-      "size_kb": 14198,
+      "count": 21487,
+      "size_kb": 14182,
       "parts": 1
     },
     {
@@ -237,8 +237,8 @@
     {
       "category": "seafood",
       "file": "cb-foods-seafood.json",
-      "count": 21431,
-      "size_kb": 14640,
+      "count": 21469,
+      "size_kb": 14667,
       "parts": 1
     },
     {
@@ -251,8 +251,8 @@
     {
       "category": "milk",
       "file": "cb-foods-milk.json",
-      "count": 18944,
-      "size_kb": 11057,
+      "count": 18783,
+      "size_kb": 10965,
       "parts": 1
     },
     {
@@ -317,7 +317,7 @@
     {
       "category": "grains",
       "file": "cb-foods-grains-2of2.json",
-      "count": 1235,
+      "count": 1234,
       "size_kb": 754,
       "part": 2,
       "parts": 2
@@ -325,8 +325,8 @@
     {
       "category": "rice",
       "file": "cb-foods-rice.json",
-      "count": 5556,
-      "size_kb": 3284,
+      "count": 5554,
+      "size_kb": 3283,
       "parts": 1
     },
     {
@@ -339,7 +339,7 @@
     {
       "category": "bakery",
       "file": "cb-foods-bakery-1of2.json",
-      "count": 25670,
+      "count": 25668,
       "size_kb": 14999,
       "part": 1,
       "parts": 2
@@ -347,8 +347,8 @@
     {
       "category": "bakery",
       "file": "cb-foods-bakery-2of2.json",
-      "count": 7163,
-      "size_kb": 4209,
+      "count": 7326,
+      "size_kb": 4304,
       "part": 2,
       "parts": 2
     },
@@ -371,8 +371,8 @@
     {
       "category": "vegetables",
       "file": "cb-foods-vegetables-3of3.json",
-      "count": 13591,
-      "size_kb": 9224,
+      "count": 13597,
+      "size_kb": 9228,
       "part": 3,
       "parts": 3
     },
@@ -387,8 +387,8 @@
     {
       "category": "fruits",
       "file": "cb-foods-fruits-2of2.json",
-      "count": 9040,
-      "size_kb": 5501,
+      "count": 9023,
+      "size_kb": 5491,
       "part": 2,
       "parts": 2
     },
@@ -409,8 +409,8 @@
     {
       "category": "spreads",
       "file": "cb-foods-spreads.json",
-      "count": 23547,
-      "size_kb": 14147,
+      "count": 23545,
+      "size_kb": 14146,
       "parts": 1
     },
     {
@@ -468,8 +468,8 @@
     {
       "category": "meals",
       "file": "cb-foods-meals-2of2.json",
-      "count": 14472,
-      "size_kb": 8872,
+      "count": 14497,
+      "size_kb": 8887,
       "part": 2,
       "parts": 2
     },
@@ -505,7 +505,7 @@
     {
       "category": "desserts",
       "file": "cb-foods-desserts-2of3.json",
-      "count": 24702,
+      "count": 24701,
       "size_kb": 14999,
       "part": 2,
       "parts": 3
@@ -513,8 +513,8 @@
     {
       "category": "desserts",
       "file": "cb-foods-desserts-3of3.json",
-      "count": 17662,
-      "size_kb": 10796,
+      "count": 17692,
+      "size_kb": 10814,
       "part": 3,
       "parts": 3
     },
@@ -537,8 +537,8 @@
     {
       "category": "candy",
       "file": "cb-foods-candy-3of3.json",
-      "count": 6790,
-      "size_kb": 4222,
+      "count": 6787,
+      "size_kb": 4220,
       "part": 3,
       "parts": 3
     },
@@ -607,7 +607,7 @@
     {
       "category": "sauces",
       "file": "cb-foods-sauces-1of2.json",
-      "count": 25565,
+      "count": 25568,
       "size_kb": 14999,
       "part": 1,
       "parts": 2
@@ -615,8 +615,8 @@
     {
       "category": "sauces",
       "file": "cb-foods-sauces-2of2.json",
-      "count": 19442,
-      "size_kb": 11390,
+      "count": 19401,
+      "size_kb": 11366,
       "part": 2,
       "parts": 2
     },
@@ -674,7 +674,7 @@
     {
       "category": "other",
       "file": "cb-foods-other-3of7.json",
-      "count": 28417,
+      "count": 28418,
       "size_kb": 14999,
       "part": 3,
       "parts": 7
@@ -690,7 +690,7 @@
     {
       "category": "other",
       "file": "cb-foods-other-5of7.json",
-      "count": 27950,
+      "count": 27948,
       "size_kb": 14999,
       "part": 5,
       "parts": 7
@@ -706,8 +706,8 @@
     {
       "category": "other",
       "file": "cb-foods-other-7of7.json",
-      "count": 4220,
-      "size_kb": 2273,
+      "count": 4210,
+      "size_kb": 2267,
       "part": 7,
       "parts": 7
     }
